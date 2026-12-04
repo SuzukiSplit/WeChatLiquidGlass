@@ -1,0 +1,10 @@
+Package: com.suzuki.wechatliquidglass
+Name: WeChat Liquid Glass
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Description: WeChat 8.0.81+ true system Liquid Glass on all jailbroken iPhones. No switch: installs and takes effect. Rolls back to original UI on any surface where the system glass interface is unavailable. No frosted-glass simulation. iOS 26+ only; rolls back on iOS 17.
+Maintainer: Suzuki
+Author: Suzuki
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Tag: purpose::tweak
